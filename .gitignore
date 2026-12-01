@@ -1,0 +1,5 @@
+*.exe
+*.o
+.minigit/
+test.txt
+notes.txt
